@@ -1,13 +1,3 @@
 # netbird-opennebula
 
-```
- ____________________________________
-/ I feel like a wet parking meter on \
-\ Darvon!                            /
- ------------------------------------
-        \   ^__^
-         \  (oo)\_______
-            (__)\       )\/\
-                ||----w |
-                ||     ||
-```
+Despliegue automático de un nodo de salida [Netbird](https://netbird.io/) en [OpenNebula](https://opennebula.io/).
