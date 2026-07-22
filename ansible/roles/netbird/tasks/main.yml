@@ -1,0 +1,21 @@
+---
+- name: Añadir el repositorio
+  ansible.builtin.deb822_repository:
+    name: netbird
+    types: deb
+    uris: https://pkgs.netbird.io/debian
+    suites: stable
+    components: main
+    architectures: "{{ ansible_facts['architecture'] | regex_replace('x86_64', 'amd64') }}"
+    signed_by: https://pkgs.netbird.io/debian/public.key
+    state: present
+
+- name: Actualizar el índice de paquetes
+  ansible.builtin.apt:
+    update_cache: true
+
+- name: Instalar el paquete
+  ansible.builtin.apt:
+    name:
+      - netbird
+    state: latest

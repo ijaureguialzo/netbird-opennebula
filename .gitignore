@@ -106,3 +106,7 @@ MobileBackups.trash
 tmbootpicker.efi
 .idea/
 .env
+
+terraform/.terraform.lock.hcl
+
+terraform/variables.tf
