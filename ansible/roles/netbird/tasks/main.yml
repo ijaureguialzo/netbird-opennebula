@@ -19,3 +19,10 @@
     name:
       - netbird
     state: latest
+
+- name: Añadir el repositorio de NetBird a unattended-upgrades
+  ansible.builtin.lineinfile:
+    path: /etc/apt/apt.conf.d/50unattended-upgrades
+    insertafter: '^\s*Unattended-Upgrade::Origins-Pattern\s*\{'
+    line: '        "origin=Artifactory,codename=stable";'
+    state: present
